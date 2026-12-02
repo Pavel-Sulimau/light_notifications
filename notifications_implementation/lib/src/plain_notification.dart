@@ -1,11 +1,8 @@
-import 'package:flutter/material.dart' hide Notification;
+import 'package:material_ui/material_ui.dart' hide Notification;
 import 'package:notifications_interface/notifications_interface.dart';
 
 class PlainNotification extends StatelessWidget {
-  const PlainNotification({
-    Key? key,
-    required this.notification,
-  }) : super(key: key);
+  const PlainNotification({super.key, required this.notification});
 
   final Notification notification;
 
@@ -19,9 +16,7 @@ class PlainNotification extends StatelessWidget {
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Text(notification.text),
-          ],
+          children: [Text(notification.text)],
         ),
       ),
     );

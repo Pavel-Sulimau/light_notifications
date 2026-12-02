@@ -1,13 +1,13 @@
 name: notifications_interface
 description: A simple API to show notifications in a loosely coupled manner.
-version: 0.1.1
+version: 0.1.2
 
 environment:
   sdk: ">=3.0.0 <4.0.0"
 
 dependencies:
-  equatable: ^3.0.0
+  equatable: ">=2.0.5 <4.0.0"
 
 dev_dependencies:
-  stanalysis:
-    git: https://github.com/Pavel-Sulimau/stanalysis.git
+  lints: ^6.1.0
+  test: ^1.25.0
