@@ -7,11 +7,14 @@ class Notifier {
   Notifier._();
 
   static final Notifier _instance = Notifier._();
-  final _notificationStreamController = StreamController<Notification>.broadcast();
+  final _notificationStreamController =
+      StreamController<Notification>.broadcast();
 
-  Stream<Notification> get notifications => _notificationStreamController.stream;
+  Stream<Notification> get notifications =>
+      _notificationStreamController.stream;
 
-  void send(Notification notification) => _notificationStreamController.add(notification);
+  void send(Notification notification) =>
+      _notificationStreamController.add(notification);
 
   void dispose() => _notificationStreamController.close();
 }

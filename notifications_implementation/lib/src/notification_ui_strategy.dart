@@ -6,14 +6,14 @@ import 'plain_notification.dart';
 typedef NotificationUIStrategy = NotificationUI Function(Notification);
 
 class NotificationUI {
-  NotificationUI(this.widgetBuilder, this.settings);
+  const NotificationUI(this.widgetBuilder, this.settings);
 
   final WidgetBuilder widgetBuilder;
   final NotificationSettings settings;
 }
 
 class NotificationSettings {
-  NotificationSettings({
+  const NotificationSettings({
     this.presenceTime = const Duration(seconds: 5),
     this.place = NotificationPlace.bottom,
   });
@@ -22,14 +22,12 @@ class NotificationSettings {
   final NotificationPlace place;
 }
 
-enum NotificationPlace {
-  bottom,
-  top,
-}
+enum NotificationPlace { bottom, top }
 
 NotificationUI defaultNotificationUIStrategy(Notification notification) {
   return NotificationUI(
-    (BuildContext buildContext) => PlainNotification(notification: notification),
-    NotificationSettings(),
+    (BuildContext buildContext) =>
+        PlainNotification(notification: notification),
+    const NotificationSettings(),
   );
 }

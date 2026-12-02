@@ -1,23 +1,20 @@
 name: notifications_implementation
-description: An implementation of 'notifications_interface' which helps in
-  working with notifications a loosely coupled manner.
-version: 0.0.1
+description: A Flutter overlay for notifications sent through notifications_interface.
+version: 0.1.1
 publish_to: none
 
 environment:
-  sdk: ">=2.17.0 <3.0.0"
-  flutter: ">=3.0.0"
+  sdk: ^3.12.0
+  flutter: ">=3.44.0"
 
 dependencies:
   flutter:
     sdk: flutter
+  material_ui: ^1.0.1
   notifications_interface:
-    git:
-      url: https://github.com/Pavel-Sulimau/light_notifications.git
-      path: notifications_interface
-    # path: '../notifications_interface/'
-  overlay_support: ^2.0.1
+    path: ../notifications_interface
 
 dev_dependencies:
-  stanalysis:
-    git: https://github.com/Pavel-Sulimau/stanalysis.git
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
