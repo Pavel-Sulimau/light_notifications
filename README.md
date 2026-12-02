@@ -9,17 +9,19 @@ Send notifications from Dart code and render them as Flutter banners. Use the in
 
 ## Install from Git
 
-Add the packages you import to your app's pubspec. If you pin a revision, use the same ref for both entries.
+Add the packages you import to your app's pubspec. When importing both packages, replace both placeholders below with the same full commit SHA. Pub resolves the implementation’s sibling dependency to that exact commit, so a branch name or an omitted ref on the direct interface dependency can cause a source conflict.
 
 ```yaml
 dependencies:
   notifications_interface:
     git:
       url: https://github.com/Pavel-Sulimau/light_notifications.git
+      ref: <full-commit-sha>
       path: notifications_interface
   notifications_implementation:
     git:
       url: https://github.com/Pavel-Sulimau/light_notifications.git
+      ref: <full-commit-sha>
       path: notifications_implementation
 ```
 
