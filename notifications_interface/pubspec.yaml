@@ -1,12 +1,12 @@
 name: notifications_interface
 description: A simple API to show notifications in a loosely coupled manner.
-version: 0.1.0
+version: 0.1.1
 
 environment:
-  sdk: ">=2.17.0 <3.0.0"
+  sdk: ">=3.0.0 <4.0.0"
 
 dependencies:
-  equatable: ^2.0.3
+  equatable: ^3.0.0
 
 dev_dependencies:
   stanalysis:
